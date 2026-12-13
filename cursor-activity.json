@@ -2,14 +2,14 @@
   "handle": "syntaxx",
   "displayName": "Louis Van Santvliet",
   "profile": "https://cursor.com/@syntaxx",
-  "totalTokens": 797759431,
+  "totalTokens": 800234946,
   "createdAt": "2026-07-28T19:02:44.022Z",
   "mostActiveMonth": "September",
   "mostActiveDay": "Sep 20",
   "longestStreak": 12,
-  "currentStreak": 2,
+  "currentStreak": 1,
   "agentsLocal": 8,
-  "agentsCloud": 0,
+  "agentsCloud": 1,
   "longestAgentSeconds": 2281,
   "activityCounts": [
     {
@@ -255,6 +255,10 @@
     {
       "date": "2026-12-11",
       "count": 166194
+    },
+    {
+      "date": "2026-12-13",
+      "count": 2475515
     }
   ]
 }
